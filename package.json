@@ -1,0 +1,1 @@
+{"name":"village-service-map","private":true,"scripts":{"db:create":"npx wrangler d1 create village-service-map","db:migrate":"npx wrangler d1 execute village-service-map --remote --file=migrations/0001_init.sql","deploy":"npx wrangler pages deploy public","dev":"npx wrangler pages dev public","test":"node scripts/test.mjs"}}

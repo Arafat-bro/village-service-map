@@ -1,0 +1,7 @@
+CREATE TABLE places(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,category TEXT,area TEXT,phone TEXT,lat REAL,lng REAL,note TEXT,status TEXT DEFAULT 'pending',featured INTEGER DEFAULT 0,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE businesses(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,category TEXT,area TEXT,phone TEXT,lat REAL,lng REAL,note TEXT,status TEXT DEFAULT 'pending',featured INTEGER DEFAULT 0,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE payments(id INTEGER PRIMARY KEY AUTOINCREMENT,business TEXT,amount REAL,method TEXT,trx TEXT,status TEXT,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE notices(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,category TEXT,area TEXT,phone TEXT,lat REAL,lng REAL,note TEXT,status TEXT DEFAULT 'approved',featured INTEGER DEFAULT 0);
+CREATE TABLE prices(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,category TEXT,area TEXT,phone TEXT,lat REAL,lng REAL,note TEXT,status TEXT DEFAULT 'approved',featured INTEGER DEFAULT 0);
+CREATE TABLE takedown(id INTEGER PRIMARY KEY AUTOINCREMENT,name TEXT,category TEXT,area TEXT,phone TEXT,lat REAL,lng REAL,note TEXT,status TEXT DEFAULT 'pending',featured INTEGER DEFAULT 0);
+INSERT INTO places(name,category,area,lat,lng,status,featured) VALUES('ফেনী জেনারেল হাসপাতাল','hospital','ফেনী সদর',23.019,91.398,'approved',1),('ফেনী সরকারি কলেজ','school','ফেনী সদর',23.012,91.405,'approved',0),('BADC ফেনী','agriculture','ফেনী সদর',23.020,91.390,'approved',0);
